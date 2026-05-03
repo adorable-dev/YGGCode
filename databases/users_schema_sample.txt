@@ -1,0 +1,58 @@
+Warning: Permanently added '[62.112.11.32]:56463' (ED25519) to the list of known hosts.
+Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+rank	smallint(6)	NO	MUL	0	
+nickname	varchar(255)	NO	UNI	NULL	
+email	varchar(255)	NO	UNI	NULL	
+pass	text	NO		NULL	
+salt	text	YES		NULL	
+avatar	varchar(255)	YES		NULL	
+age	varchar(11)	NO		NULL	
+gender	smallint(6)	NO		NULL	
+country	varchar(255)	NO		NULL	
+profile_desc	text	NO		NULL	
+join_date	int(11)	YES		NULL	
+last_activity_date	int(11)	NO		0	
+last_comment_date	int(11)	YES		0	
+passkey	varchar(255)	YES		NULL	
+reset_token	varchar(40)	NO	MUL	NULL	
+notified	int(11)	NO		0	
+ban	smallint(6)	NO		0	
+ban_reason	text	NO		NULL	
+allow_porn	smallint(6)	NO		0	
+view_disabled_announce	smallint(6)	YES		0	
+torrent_pass	varchar(32)	NO		NULL	
+torrent_pass_version	int(11)	NO		0	
+can_leech	tinyint(4)	NO		1	
+downloaded	bigint(20) unsigned	NO		0	
+uploaded	bigint(20) unsigned	NO	MUL	0	
+download_multiplier	float	NO		1	
+upload_multiplier	float	NO		1	
+end_freeleech	int(11)	NO		0	
+favourites	text	YES		NULL	
+last_comment_timestamp	int(11)	YES		0	
+downloads	text	YES		NULL	
+is_valid	smallint(6)	YES		0	
+token_validation	varchar(255)	YES	MUL	NULL	
+notifications	int(11)	YES		0	
+validations	text	YES		NULL	
+flagged	int(11)	YES		0	
+sanctions	text	YES		NULL	
+forum_id	int(11)	YES		0	
+settings	text	YES		NULL	
+ignored	text	YES		NULL	
+count_pm	int(11)	YES		0	
+unread_pm	int(11)	YES		0	
+status_auto_messages	text	YES		NULL	
+unread_auto_pm	int(11)	NO		0	
+tokens	int(11)	NO		0	
+is_donator	smallint(6)	YES		0	
+tracker_id	smallint(6)	YES		-1	
+adult_content_banned	tinyint(1)	NO		0	
+premium_until	int(11)	YES		0	
+id	rank	nickname	email	pass	salt	avatar	age	gender	country	profile_desc	join_date	last_activity_date	last_comment_date	passkey	reset_token	notified	ban	ban_reason	allow_porn	view_disabled_announce	torrent_pass	torrent_pass_version	can_leech	downloaded	uploaded	download_multiplier	upload_multiplier	end_freeleech	favourites	last_comment_timestamp	downloads	is_valid	token_validation	notifications	validations	flagged	sanctions	forum_id	settings	ignored	count_pm	unread_pm	status_auto_messages	unread_auto_pm	tokens	is_donator	tracker_id	adult_content_banned	premium_until
+13720810	0	Vraiconnection	[REDACTED]	[REDACTED]	[REDACTED]	NULL		0			1771938986	0	0	NULL		0	0		0	0	a1Nf3iQZIK7lBDfjfb5NaMHgZ0Hum6j1	0	1	1073741274	10737412740	1	1	0	NULL	0	NULL	0	30ad401f382e9784ec807c38de76f3f6	0	NULL	0	NULL	0	{"pm":{"enable":true,"condition_sender_age":"2weeks"},"enable_at_content":false}	NULL	0	0	NULL	0	0	0	-1	0	0
+13720808	0	01tiloup01	[REDACTED]	[REDACTED]	[REDACTED]	NULL		0			1771938923	0	0	NULL		0	0		0	0	al4gzVEZVFC1I2bJhHkZnfnfgzFNZemp	0	1	1073741274	10737412740	1	1	0	NULL	0	NULL	0	32380ed17eb2059a126b4b20f2ff70c7	0	NULL	0	NULL	0	{"pm":{"enable":true,"condition_sender_age":"2weeks"},"enable_at_content":false}	NULL	0	0	NULL	0	0	0	-1	0	0
+13720805	0	Thibault31c	[REDACTED]	[REDACTED]	[REDACTED]	NULL		0			1771938759	1771938788	0	NULL		0	0		0	0	7i7PhqV8LC5tQbOAs3x4OTpnDtXlNTlr	0	1	1073741274	10737412740	1	1	0	NULL	0	NULL	1	NULL	0	NULL	0	NULL	0	{"pm":{"enable":true,"condition_sender_age":"2weeks"},"enable_at_content":false}	NULL	0	0	NULL	0	0	0	-1	0	0
+13720804	0	Pauline8i	[REDACTED]	[REDACTED]	[REDACTED]	NULL		0			1771938605	1771938624	0	NULL		0	0		0	0	xs57cT9a4QVF9UBIBeGrFFWmQDAa4Cc3	0	1	1073741274	10737412740	1	1	0	NULL	0	NULL	1	NULL	0	NULL	0	NULL	0	{"pm":{"enable":true,"condition_sender_age":"2weeks"},"enable_at_content":false}	NULL	0	0	NULL	0	0	0	-1	0	0
+13720803	0	Zetimcouk	[REDACTED]	[REDACTED]	[REDACTED]	NULL		0			1771938560	1771938726	0	NULL		0	0		0	0	g7dydqbPEbrVkjTZOnsKPEa5dHSzyleO	0	1	1073741274	10737412740	1	1	0	NULL	0	NULL	1	NULL	0	NULL	0	NULL	0	{"pm":{"enable":true,"condition_sender_age":"2weeks"},"enable_at_content":false}	NULL	0	0	NULL	0	0	0	-1	0	0

@@ -1,0 +1,22 @@
+Warning: Permanently added '[62.112.11.32]:56463' (ED25519) to the list of known hosts.
+name	value
+torrent_pass_private_key	qby7Tjjp5jgKJLT7qVRr09ex8jH
+announce_interval	2400
+auto_register	0
+debug	0
+anonymous_announce	0
+listen_port	8080
+anonymous_scrape	0
+log_announce	0
+clean_up_interval	60
+table_users	users
+column_users_uid	id
+table_files	xbt_files
+table_files_users	xbt_files_users
+column_files_fid	fid
+read_db_interval	120
+write_db_interval	30
+clean_up_interval	120
+require_announce_signature	1
+announce_signature_lifetime	604800
+announce_signature_key	xf7mTOvmX2tHeXDz2CkkmJddUdia8wu6
